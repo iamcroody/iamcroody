@@ -2,6 +2,8 @@
 
 ![gitartwork](art/gitartwork.svg)
 
+![Croody](art/croody-pixel.svg)
+
 <br><br><br>
 
 ---
